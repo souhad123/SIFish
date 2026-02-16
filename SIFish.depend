@@ -1,0 +1,57 @@
+# depslib dependency file v1.0
+1731768916 source:/home/erwan/Documents/CodeBlocks/SIFIsh/SIFish/cube.cpp
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<cstdlib>
+	<cstdio>
+	<jpeglib.h>
+	<iostream>
+	<vector>
+	<cmath>
+	"PrimitiveSphere.h"
+	"PrimitiveTorus.h"
+	"PrimitiveCylindre.h"
+	"PrimitiveTrunquedPyramid.h"
+
+1730069165 /home/erwan/Documents/CodeBlocks/SIFIsh/SIFish/PrimitiveSphere.h
+	<vector>
+	<GL/glut.h>
+	"Point.h"
+
+1730039231 /home/erwan/Documents/CodeBlocks/SIFIsh/SIFish/Point.h
+
+1730070462 /home/erwan/Documents/CodeBlocks/SIFIsh/SIFish/PrimitiveTorus.h
+	<vector>
+	"Point.h"
+
+1730071649 /home/erwan/Documents/CodeBlocks/SIFIsh/SIFish/PrimitiveCylindre.h
+	<vector>
+	<GL/glut.h>
+	"Point.h"
+
+1730034453 /home/erwan/Documents/CodeBlocks/SIFIsh/SIFish/PrimitiveTrunquedPyramid.h
+	<vector>
+	<GL/glut.h>
+	"Point.h"
+
+1729784954 source:/home/erwan/Documents/CodeBlocks/SIFIsh/SIFish/Point.cpp
+	"Point.h"
+	<cstdio>
+
+1730119971 source:/home/erwan/Documents/CodeBlocks/SIFIsh/SIFish/PrimitiveCylindre.cpp
+	"PrimitiveCylindre.h"
+	<cmath>
+
+1730071649 source:/home/erwan/Documents/CodeBlocks/SIFIsh/SIFish/PrimitiveSphere.cpp
+	"PrimitiveSphere.h"
+	<cmath>
+
+1730070602 source:/home/erwan/Documents/CodeBlocks/SIFIsh/SIFish/PrimitiveTorus.cpp
+	"PrimitiveTorus.h"
+	<cmath>
+	<GL/gl.h>
+
+1730070792 source:/home/erwan/Documents/CodeBlocks/SIFIsh/SIFish/PrimitiveTrunquedPyramid.cpp
+	"PrimitiveTrunquedPyramid.h"
+	<cmath>
+
